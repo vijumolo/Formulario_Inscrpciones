@@ -1,0 +1,5 @@
+{
+  "name": "Sistema de Registro de Eventos",
+  "description": "Una aplicación de formulario de inscripción para registrar participantes en eventos, ver los datos y exportarlos. Similar en estilo a Microsoft Forms, permite la gestión de registros directamente en el navegador.",
+  "requestFramePermissions": []
+}
